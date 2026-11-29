@@ -1,0 +1,6 @@
+{
+  "name": "ZESTORA — Smart Restaurant & Dining Platform",
+  "description": "ZESTORA is a modern, full-featured restaurant web application offering interactive menu browsing, dish customization, cart and checkout, table reservations, order tracking, user profiles, and an administrative management console.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
